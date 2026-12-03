@@ -57,7 +57,9 @@
       "source-map-js": "^1.2.2",
       "storybook": ">=8.6.19",
       "vite": ">=2.14.2",
-      "minimatch": ">=11.0.1"
+      "minimatch": ">=11.0.1",
+      "cross-spawn": ">=7.1.0",
+      "glob": ">=14.0.6"
     }
   }
 }
